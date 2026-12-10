@@ -42,6 +42,7 @@ const copy = {
       { title: 'Langages & données', detail: 'TypeScript, JavaScript, SQL, PostgreSQL', more: 'TypeScript dans Transora, Séjoura et Schooly. SQL et PostgreSQL structurent les données métier de Transora.' },
       { title: 'Développement frontend', detail: 'React, Next.js, Tailwind CSS, interfaces adaptatives', more: 'Interfaces Next.js et React dans Séjoura, Trouvetou et Schooly, avec Tailwind CSS.' },
       { title: 'Backend & API', detail: 'Node.js, Express, API REST, Supabase, webhooks', more: 'API Node.js/Express et PostgreSQL dans Transora. Séjoura et Schooly utilisent Supabase; Séjoura documente des webhooks Wave.' },
+      { title: 'Backend Python & données NoSQL', detail: 'Python, FastAPI, MongoDB, Motor (accès asynchrone)', more: 'StockPilot met en pratique le développement d’API avec Python et FastAPI et la persistance MongoDB. Le pilote asynchrone Motor est en cours d’intégration et de validation dans l’environnement du projet.' },
       { title: 'Bases de données & sécurité', detail: 'PostgreSQL, Supabase, JWT, authentification, RLS', more: 'JWT dans Transora; politiques RLS et authentification Supabase dans Séjoura et Schooly. Les dépôts incluent des contrôles CI.' },
       { title: 'Architecture SaaS & produit', detail: 'Multi-tenant, conception métier, cycle produit', more: 'Transora et Schooly documentent l’isolation multi-tenant. Les projets couvrent le cadrage produit, les règles métier et leur implémentation.' },
       { title: 'Outils & workflows assistés par IA', detail: 'Git, GitHub Actions CI, outils d’assistance IA', more: 'Le workflow GitHub Actions de ce portfolio vérifie le lint, TypeScript et le build. Les formations OpenClassrooms abordent les agents IA et le vibe coding; l’IA assiste certaines étapes sans remplacer la vérification.' }
@@ -76,15 +77,16 @@ const copy = {
     audienceLabel: 'Pour qui',
     featuresLabel: 'Fonctionnalités vérifiées',
     contributionLabel: 'Ma contribution',
-    projectVisualNotes: { transora: 'Illustration', sejoura: 'Capture du tableau de bord', trouvetou: 'Logo du projet', schooly: 'Illustration', control: 'Illustration' },
-    projectNames: { transora: 'Transora', sejoura: 'Séjoura', trouvetou: 'Trouvetou', schooly: 'Schooly', control: 'Refontiq Control Center' },
-    projectStatus: { transora: 'En développement', sejoura: 'Plateforme SaaS', trouvetou: 'Catalogue & réservations', schooly: 'Noyau en service · évolution en cours', control: 'Outil interne' },
+    projectVisualNotes: { transora: 'Illustration', sejoura: 'Capture du tableau de bord', trouvetou: 'Logo du projet', schooly: 'Illustration', control: 'Illustration', stockpilot: 'Illustration' },
+    projectNames: { transora: 'Transora', sejoura: 'Séjoura', trouvetou: 'Trouvetou', schooly: 'Schooly', control: 'Refontiq Control Center', stockpilot: 'StockPilot' },
+    projectStatus: { transora: 'En développement', sejoura: 'Plateforme SaaS', trouvetou: 'Catalogue & réservations', schooly: 'Noyau en service · évolution en cours', control: 'Outil interne', stockpilot: 'En développement' },
     projectAudiences: {
       transora: 'Entreprises de transport interurbain et gares',
       sejoura: 'Hôtels et gestionnaires de résidences meublées',
       trouvetou: 'Voyageurs, familles et personnes recherchant un établissement',
       schooly: 'Directions, secrétariats et équipes des établissements scolaires',
       control: 'Équipe opérationnelle de l’écosystème REFONTIQ',
+      stockpilot: 'Commerçants, petites entreprises et équipes de gestion de stock',
     },
     projectDescriptions: {
       transora: 'Plateforme SaaS qui centralise les opérations de transport interurbain dans une API multi-tenant.',
@@ -92,6 +94,7 @@ const copy = {
       trouvetou: 'Catalogue multi-catégories pour découvrir des hôtels, résidences, écoles, cliniques et restaurants.',
       schooly: 'Solution de digitalisation de la gestion scolaire; le noyau administratif documenté en service évolue encore.',
       control: 'Outil interne de pilotage REFONTIQ, notamment utilisé pour valider des demandes d’abonnement de Séjoura.',
+      stockpilot: 'Application SaaS de gestion de stock construite avec Vue 3, TypeScript, Python, FastAPI et MongoDB.',
     },
     projectFeatures: {
       transora: 'Réseau de villes, gares et lignes · réservations et places · billets QR et contrôle en lecture seule. Paiements carte et Mobile Money confirmés manuellement; aucun prestataire n’est connecté.',
@@ -99,6 +102,7 @@ const copy = {
       trouvetou: 'Annonces reliées à Supabase · recherche par catégorie et proximité · réservation hôtelière et demande de place scolaire depuis l’interface.',
       schooly: 'Structure scolaire · admissions et réinscriptions · suivi des places · socle financier. Les bulletins et plusieurs modules pédagogiques restent en développement; l’accès parent évolue encore.',
       control: 'Validation des demandes d’abonnement Séjoura transférée depuis la console locale; le dépôt et les autres modules ne sont pas publics.',
+      stockpilot: 'Gestion des produits et catégories · mouvements d’entrée et de sortie · alertes de stock faible · tableau de bord. Le module Achats et coûts d’acquisition est en cours de développement.',
     },
     projectContributions: {
       transora: 'Conception produit, modèle métier multi-tenant et développement Full Stack de l’API et des parcours opérationnels.',
@@ -106,6 +110,7 @@ const copy = {
       trouvetou: 'Conception du parcours de découverte et développement du catalogue connecté aux données Supabase.',
       schooly: 'Conception de la solution et développement des fondations de gestion scolaire dans un monorepo multi-applications.',
       control: 'Conception et développement de l’outil de pilotage au sein de l’écosystème REFONTIQ.',
+      stockpilot: 'Conception du produit et développement Full Stack, avec API FastAPI, persistance MongoDB et intégration progressive des workflows de gestion commerciale.',
     },
     projectTags: {
       transora: ['Node.js', 'Express', 'PostgreSQL', 'TypeScript'],
@@ -113,6 +118,7 @@ const copy = {
       trouvetou: ['Next.js', 'React', 'Supabase', 'Tailwind CSS'],
       schooly: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS'],
       control: ['Refontiq'],
+      stockpilot: ['Vue 3', 'TypeScript', 'Python', 'FastAPI', 'MongoDB', 'Motor'],
     },
     illustrationLabel: { transora: 'RÉSERVATIONS & BILLETS', schooly: 'GESTION SCOLAIRE' },
     contactTag: 'TRAVAILLONS ENSEMBLE',
@@ -146,6 +152,7 @@ const copy = {
       { title: 'Programming Languages & Data', detail: 'TypeScript, JavaScript, SQL, PostgreSQL', more: 'TypeScript in Transora, Séjoura and Schooly. SQL and PostgreSQL structure Transora business data.' },
       { title: 'Frontend Development', detail: 'React, Next.js, Tailwind CSS, responsive interfaces', more: 'Next.js and React interfaces in Séjoura, Trouvetou and Schooly, styled with Tailwind CSS.' },
       { title: 'Backend Development & APIs', detail: 'Node.js, Express, REST APIs, Supabase, webhooks', more: 'Node.js/Express API and PostgreSQL in Transora. Séjoura and Schooly use Supabase; Séjoura documents Wave webhooks.' },
+      { title: 'Python Backend & NoSQL Data', detail: 'Python, FastAPI, MongoDB, Motor (async access)', more: 'StockPilot applies Python and FastAPI to API development with MongoDB persistence. The asynchronous Motor driver is being integrated and validated in the project environment.' },
       { title: 'Database & Security', detail: 'PostgreSQL, Supabase, JWT, authentication, RLS', more: 'JWT in Transora; Supabase authentication and RLS policies in Séjoura and Schooly. The repositories include CI checks.' },
       { title: 'SaaS Architecture & Product Development', detail: 'Multi-tenancy, business workflows, product lifecycle', more: 'Transora and Schooly document tenant isolation. Projects cover product discovery, business rules and their implementation.' },
       { title: 'Development Tools & AI-Assisted Workflows', detail: 'Git, GitHub Actions CI, AI-assisted tools', more: 'This portfolio’s GitHub Actions workflow checks lint, TypeScript and the build. OpenClassrooms training covers AI agents and vibe coding; AI supports selected steps while I remain responsible for reviewing the work.' }
@@ -180,15 +187,16 @@ const copy = {
     audienceLabel: 'For',
     featuresLabel: 'Verified capabilities',
     contributionLabel: 'My contribution',
-    projectVisualNotes: { transora: 'Illustration', sejoura: 'Dashboard screenshot', trouvetou: 'Project logo', schooly: 'Illustration', control: 'Illustration' },
-    projectNames: { transora: 'Transora', sejoura: 'Séjoura', trouvetou: 'Trouvetou', schooly: 'Schooly', control: 'Refontiq Control Center' },
-    projectStatus: { transora: 'In development', sejoura: 'SaaS platform', trouvetou: 'Catalog & bookings', schooly: 'Core in service · evolving', control: 'Internal tool' },
+    projectVisualNotes: { transora: 'Illustration', sejoura: 'Dashboard screenshot', trouvetou: 'Project logo', schooly: 'Illustration', control: 'Illustration', stockpilot: 'Illustration' },
+    projectNames: { transora: 'Transora', sejoura: 'Séjoura', trouvetou: 'Trouvetou', schooly: 'Schooly', control: 'Refontiq Control Center', stockpilot: 'StockPilot' },
+    projectStatus: { transora: 'In development', sejoura: 'SaaS platform', trouvetou: 'Catalog & bookings', schooly: 'Core in service · evolving', control: 'Internal tool', stockpilot: 'In development' },
     projectAudiences: {
       transora: 'Intercity transport companies and bus stations',
       sejoura: 'Hotels and furnished residence operators',
       trouvetou: 'Travelers, families and people looking for local services',
       schooly: 'School leadership, administrative teams and staff',
       control: 'REFONTIQ ecosystem operations team',
+      stockpilot: 'Retailers, small businesses and inventory teams',
     },
     projectDescriptions: {
       transora: 'A multi-tenant SaaS platform that centralizes intercity transport operations through an API.',
@@ -196,6 +204,7 @@ const copy = {
       trouvetou: 'A multi-category catalog for discovering hotels, residences, schools, clinics and restaurants.',
       schooly: 'A school management product whose documented core is in service and continues to evolve.',
       control: 'An internal REFONTIQ operations tool, including approval of Séjoura subscription requests.',
+      stockpilot: 'A stock-management SaaS application built with Vue 3, TypeScript, Python, FastAPI and MongoDB.',
     },
     projectFeatures: {
       transora: 'Cities, stations and route network · bookings and seat inventory · QR tickets with read-only validation. Card and mobile money payments are confirmed manually; no provider is connected.',
@@ -203,6 +212,7 @@ const copy = {
       trouvetou: 'Supabase-backed listings · category and nearby search · hotel booking and school-seat request flows in the interface.',
       schooly: 'School structure · admissions and re-enrollment · seat tracking · financial core. Report cards and several teaching modules remain in development; parent access is still evolving.',
       control: 'Subscription request approval moved out of Séjoura’s local console; the repository and other modules are not public.',
+      stockpilot: 'Product and category management · inbound and outbound stock movements · low-stock alerts · dashboard. The Purchases and Acquisition Costs module is under development.',
     },
     projectContributions: {
       transora: 'Product design, multi-tenant business model and full-stack development of the API and operational flows.',
@@ -210,6 +220,7 @@ const copy = {
       trouvetou: 'Discovery journey design and development of the catalog connected to Supabase data.',
       schooly: 'Product design and development of the school management foundations in a multi-application monorepo.',
       control: 'Product design and development of an operations tool within the REFONTIQ ecosystem.',
+      stockpilot: 'Product design and full-stack development, with a FastAPI backend, MongoDB persistence and progressive implementation of business workflows.',
     },
     projectTags: {
       transora: ['Node.js', 'Express', 'PostgreSQL', 'TypeScript'],
@@ -217,6 +228,7 @@ const copy = {
       trouvetou: ['Next.js', 'React', 'Supabase', 'Tailwind CSS'],
       schooly: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS'],
       control: ['Refontiq'],
+      stockpilot: ['Vue 3', 'TypeScript', 'Python', 'FastAPI', 'MongoDB', 'Motor'],
     },
     illustrationLabel: { transora: 'BOOKINGS & TICKETS', schooly: 'SCHOOL MANAGEMENT' },
     contactTag: 'LET’S WORK TOGETHER',
@@ -232,22 +244,24 @@ const projectItems: Array<{
   key: keyof typeof copy.fr.projectNames;
   live: string;
   repo: string | null;
-  visual: 'transora' | 'sejoura' | 'trouvetou' | 'schooly' | 'control';
+  visual: 'transora' | 'sejoura' | 'trouvetou' | 'schooly' | 'control' | 'stockpilot';
 }> = [
   { key: 'transora', live: 'https://transora.refontiq.com/', repo: 'https://github.com/refontiq-dotcom/Transora', visual: 'transora' },
   { key: 'sejoura', live: 'https://sejoura.refontiq.com/', repo: 'https://github.com/refontiq-dotcom/Sejoura', visual: 'sejoura' },
   { key: 'trouvetou', live: 'https://trouvetou.refontiq.com/', repo: 'https://github.com/refontiq-dotcom/Trouvetou', visual: 'trouvetou' },
   { key: 'schooly', live: 'https://schooly.refontiq.com/', repo: 'https://github.com/refontiq-dotcom/schooly', visual: 'schooly' },
   { key: 'control', live: 'https://control.refontiq.com/', repo: null, visual: 'control' },
+  { key: 'stockpilot', live: null, repo: 'https://github.com/refontiq-dotcom/StockPilot', visual: 'stockpilot' },
 ];
 
-const skillIllustrations = ['/skills/core-stack.svg', '/skills/frontend-ux.svg', '/skills/backend-data.svg', '/skills/devops-security.svg', '/skills/methods-ai.svg', '/skills/devops-security.svg'];
+const skillIllustrations = ['/skills/core-stack.svg', '/skills/frontend-ux.svg', '/skills/backend-data.svg', '/skills/backend-data.svg', '/skills/devops-security.svg', '/skills/methods-ai.svg', '/skills/devops-security.svg'];
 const skillProjectRefs = [
   ['transora', 'sejoura', 'schooly'],
   ['sejoura', 'trouvetou', 'schooly'],
   ['transora', 'sejoura', 'schooly'],
   ['transora', 'sejoura', 'schooly'],
   ['transora', 'schooly'],
+  ['stockpilot'],
   [],
 ] as const;
 
@@ -430,7 +444,7 @@ export default function Home() {
         <div className="project-grid">
           {projectItems.map((project, index) => (
             <article className={`project-card project-${project.visual}`} key={project.key}>
-              <a className="project-image-link" href={project.live} target="_blank" rel="noopener noreferrer" aria-label={`${t.projectNames[project.key]} — ${t.projectLink}`}>
+              <a className="project-image-link" href={project.live ?? project.repo ?? '#'} target="_blank" rel="noopener noreferrer" aria-label={`${t.projectNames[project.key]} — ${project.live ? t.projectLink : t.sourceLink}`}>
                 {project.visual === 'sejoura' ? (
                   <Image src="/projects/sejoura-dashboard.jpg" alt={lang === 'fr' ? 'Capture du tableau de bord de Séjoura' : 'Screenshot of the Séjoura dashboard'} fill sizes="(max-width: 700px) 90vw, (max-width: 1050px) 44vw, 24vw" className="project-image" />
                 ) : project.visual === 'trouvetou' ? (
@@ -443,6 +457,8 @@ export default function Home() {
                   </div>
                 ) : project.visual === 'schooly' ? (
                   <Image src="/projects/schooly-dashboard.svg" alt={lang === 'fr' ? 'Illustration du tableau de bord Schooly : admissions, demandes et places par niveau' : 'Illustration of the Schooly dashboard: admissions, requests and seats by grade'} fill sizes="(max-width: 700px) 90vw, (max-width: 1050px) 44vw, 24vw" className="project-image" />
+                ) : project.visual === 'stockpilot' ? (
+                  <div className="project-art stockpilot-art" aria-hidden="true"><div className="stockpilot-topbar"><span>STOCKPILOT</span><i /><i /><i /></div><div className="stockpilot-panel"><div className="stockpilot-metrics"><i /><i /><i /></div><div className="stockpilot-content"><div className="stockpilot-sidebar"><b /><b /><b /><b /></div><div className="stockpilot-table"><span /><span /><span /><span /><span /><span /><span /><span /><span /></div></div></div></div>
                 ) : (
                   <div className="project-art control-art" aria-hidden="true"><div className="control-topbar"><span>REFONTIQ</span><i /><i /><i /></div><div className="control-layout"><div className="control-rail"><b /><b /><b /><b /></div><div className="control-dashboard"><span /><span /><span /><div className="control-chart"><i /><i /><i /><i /><i /><i /></div><div className="control-table"><i /><i /><i /></div></div></div></div>
                 )}
@@ -459,7 +475,7 @@ export default function Home() {
                   <div><span>{t.contributionLabel}</span><p>{t.projectContributions[project.key]}</p></div>
                 </div>
                 <div className="project-tags">{t.projectTags[project.key].map((tag) => <span key={tag}>{tag}</span>)}</div>
-                <div className="project-actions"><a className="repo-link" href={project.live} target="_blank" rel="noopener noreferrer">{t.projectLink}<ArrowUpRight size={14} /></a>{project.repo && <a className="repo-link source-link" href={project.repo} target="_blank" rel="noopener noreferrer">{t.sourceLink}<Github size={13} /></a>}</div>
+                <div className="project-actions">{project.live && <a className="repo-link" href={project.live} target="_blank" rel="noopener noreferrer">{t.projectLink}<ArrowUpRight size={14} /></a>}{project.repo && <a className="repo-link source-link" href={project.repo} target="_blank" rel="noopener noreferrer">{t.sourceLink}<Github size={13} /></a>}</div>
               </div>
             </article>
           ))}
