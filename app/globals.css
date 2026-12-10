@@ -188,6 +188,17 @@ button:focus-visible,a:focus-visible{outline:3px solid #e5233680;outline-offset:
 @media(max-width:420px){.hero-portrait{width:min(78%,285px)}.about-visual{height:250px;min-height:220px}}
 
 .project-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}.project-actions .repo-link{margin-top:13px}.source-link{color:#69707b}.source-link:hover{color:var(--red)}
+.stockpilot-art{background:linear-gradient(145deg,#10231f,#1b3c34 62%,#274b40)}
+.stockpilot-topbar{position:absolute;top:14px;left:17px;right:17px;display:flex;align-items:center;gap:6px;color:#f7f8fb;font:700 8px var(--sans);letter-spacing:1px}
+.stockpilot-topbar span{margin-right:auto}.stockpilot-topbar i{width:6px;height:6px;border-radius:50%;background:#9eb8ad}
+.stockpilot-panel{position:absolute;inset:39px 17px 15px;padding:10px;border:1px solid #ffffff20;border-radius:9px;background:#f7faf8;box-shadow:0 12px 28px #0003}
+.stockpilot-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:9px}
+.stockpilot-metrics i{height:24px;border-radius:5px;background:linear-gradient(90deg,#dce9e2 65%,#edf3ef 65%)}
+.stockpilot-content{display:flex;gap:8px;height:calc(100% - 33px)}
+.stockpilot-sidebar{width:22px;display:grid;align-content:start;gap:8px;padding-top:3px}
+.stockpilot-sidebar b{height:15px;border-radius:4px;background:#d9e5de}.stockpilot-sidebar b:first-child{background:#315e4d}
+.stockpilot-table{flex:1;display:grid;grid-template-columns:1.1fr .8fr .7fr;grid-template-rows:repeat(3,1fr);gap:6px;padding:8px;border-radius:6px;background:#edf3ef}
+.stockpilot-table span{border-radius:3px;background:#d4e0d8}.stockpilot-table span:nth-child(3n+1){background:#b9d0c2}
 .control-art{background:linear-gradient(145deg,#121a29,#202d43)}
 .control-topbar{position:absolute;top:14px;left:17px;right:17px;display:flex;align-items:center;gap:6px;color:#f7f8fb;font:700 8px var(--sans);letter-spacing:1px}
 .control-topbar span{margin-right:auto}.control-topbar i{width:6px;height:6px;border-radius:50%;background:#78859b}
