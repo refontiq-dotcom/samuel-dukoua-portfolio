@@ -1,0 +1,30 @@
+name: Build bilingual CV PDFs
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/cv-source/build_cvs.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build-cvs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF generator
+        run: pip install reportlab
+      - name: Generate French and English CVs
+        run: python docs/cv-source/build_cvs.py
+      - name: Commit generated PDFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/CV-Samuel-Dukoua-FR.pdf public/Resume-Samuel-Dukoua-EN.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(cv): refresh French and English resumes"
+            git push
+          fi
