@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'docs/cv-source/build_cvs.py'
+      - '.github/workflows/build-cvs.yml'
   workflow_dispatch:
 permissions:
   contents: write
