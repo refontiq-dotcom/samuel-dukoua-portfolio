@@ -242,7 +242,7 @@ const copy = {
 
 const projectItems: Array<{
   key: keyof typeof copy.fr.projectNames;
-  live: string;
+  live: string | null;
   repo: string | null;
   visual: 'transora' | 'sejoura' | 'trouvetou' | 'schooly' | 'control' | 'stockpilot';
 }> = [
@@ -259,9 +259,9 @@ const skillProjectRefs = [
   ['transora', 'sejoura', 'schooly'],
   ['sejoura', 'trouvetou', 'schooly'],
   ['transora', 'sejoura', 'schooly'],
+  ['stockpilot'],
   ['transora', 'sejoura', 'schooly'],
   ['transora', 'schooly'],
-  ['stockpilot'],
   [],
 ] as const;
 
