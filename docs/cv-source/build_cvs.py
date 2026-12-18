@@ -57,10 +57,10 @@ PROJECTS = [
     },
     {
         'name': 'StockPilot',
-        'live': None,
+        'live': 'https://stock-pilot-gamma-nine.vercel.app/',
         'repo': 'https://github.com/refontiq-dotcom/StockPilot',
-        'fr': 'SaaS de gestion de stock : produits, catégories, mouvements d’entrée et de sortie, alertes de seuil et tableau de bord. Module Achats et coûts d’acquisition en développement.',
-        'en': 'Inventory management SaaS: products, categories, inbound and outbound movements, low-stock alerts and dashboard. Purchases and acquisition-cost module under development.',
+        'fr': 'Application web de gestion des stocks et des achats : produits, mouvements, alertes, fournisseurs, réceptions, paiements et calcul des coûts d’acquisition.',
+        'en': 'Stock and purchasing management web application: products, movements, alerts, suppliers, receptions, payments and acquisition-cost calculation.',
     },
 ]
 
@@ -93,7 +93,7 @@ def build(fr: bool, output_dir: Path, regular_font: str, bold_font: str) -> Path
         ('LANGAGES & DONNÉES' if fr else 'LANGUAGES & DATA', 'TypeScript, JavaScript, SQL, PostgreSQL'),
         ('DÉVELOPPEMENT FRONTEND' if fr else 'FRONTEND DEVELOPMENT', 'React, Next.js, Tailwind CSS, responsive design'),
         ('BACKEND & API' if fr else 'BACKEND & APIs', 'Node.js, Express, REST, Supabase, webhooks'),
-        ('BACKEND PYTHON & API' if fr else 'PYTHON BACKEND & APIs', 'Python, FastAPI, API REST, MongoDB; Motor (intégration en cours)' if fr else 'Python, FastAPI, REST APIs, MongoDB; Motor (integration in progress)'),
+        ('BACKEND PYTHON & API' if fr else 'PYTHON BACKEND & APIs', 'Python, FastAPI, API REST, MongoDB, PyMongo Async' if fr else 'Python, FastAPI, REST APIs, MongoDB, PyMongo Async'),
         ('BASES DE DONNÉES & SÉCURITÉ' if fr else 'DATABASE & SECURITY', 'PostgreSQL, Supabase, MongoDB, JWT, authentification, RLS' if fr else 'PostgreSQL, Supabase, MongoDB, JWT, authentication, RLS'),
         ('ARCHITECTURE SAAS & PRODUIT' if fr else 'SAAS ARCHITECTURE & PRODUCT', 'Multi-tenant, règles métier, conception produit' if fr else 'Multi-tenancy, business rules, product design'),
         ('OUTILS & WORKFLOWS IA' if fr else 'TOOLS & AI-ASSISTED WORKFLOWS', 'Git, GitHub Actions, assistance IA vérifiée' if fr else 'Git, GitHub Actions, reviewed AI assistance'),
