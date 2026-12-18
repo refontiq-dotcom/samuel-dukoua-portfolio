@@ -25,7 +25,7 @@ Le portfolio distingue :
 - **Trouvetou** — catalogue d’hôtels, résidences, écoles, cliniques et restaurants avec recherche, réservation hôtelière et demande de place scolaire.
 - **Schooly** — le noyau de gestion scolaire documenté comme en service couvre la structure, les admissions, les réinscriptions, les places et un socle financier. Les bulletins et plusieurs modules pédagogiques restent en développement.
 - **Refontiq Control Center** — outil interne utilisé notamment pour valider les demandes d’abonnement Séjoura; son code source n’est pas public.
-- **StockPilot** — application SaaS de gestion de stock en développement, construite avec Vue 3, TypeScript, Python, FastAPI et MongoDB. Le module Achats et coûts d’acquisition est en cours de développement.
+- **StockPilot** — application web déployée de gestion des stocks et des achats, construite avec Vue 3, TypeScript, Python, FastAPI et MongoDB. Elle couvre les produits, les mouvements de stock, les fournisseurs, les achats, les réceptions, les frais, les paiements et le calcul des coûts d’acquisition. [Démo](https://stock-pilot-gamma-nine.vercel.app/) · [Code source](https://github.com/refontiq-dotcom/StockPilot).
 
 Les cartes proposent le site et, lorsque le dépôt est public, le code source. Les visuels marqués « Illustration » sont conceptuels et ne sont pas présentés comme des captures des applications.
 
